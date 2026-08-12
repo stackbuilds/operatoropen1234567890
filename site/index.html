@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A ready-to-build workspace running through Alloy." />
+    <title>Workspace Ready</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      a:hover { background: #e7fff3 !important; }
+      a:focus-visible { outline: 3px solid #3ccf91; outline-offset: 4px; }
+      @media (max-width: 720px) {
+        main { padding: 24px !important; }
+        section { padding: 32px 24px !important; }
+        h1 { font-size: 42px !important; }
+        .status-grid { grid-template-columns: 1fr !important; }
+      }
+    </style>
+  </head>
+  <body style="background:#07110d;color:#effbf5;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh;">
+    <main style="display:flex;align-items:center;justify-content:center;min-height:100vh;padding:48px;">
+      <section style="background:#0d1b15;border:1px solid #254638;border-radius:24px;box-shadow:0 24px 80px rgba(0,0,0,.32);max-width:960px;padding:64px;width:100%;">
+        <div style="display:flex;align-items:center;gap:10px;color:#8ce5ba;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;">
+          <span style="background:#3ccf91;border-radius:50%;box-shadow:0 0 0 6px rgba(60,207,145,.12);display:inline-block;height:10px;width:10px;"></span>
+          System online
+        </div>
+
+        <h1 style="font-family:Georgia,'Times New Roman',serif;font-size:64px;font-weight:400;letter-spacing:-.04em;line-height:1.02;margin:28px 0 20px;max-width:760px;">
+          This workspace is ready to build.
+        </h1>
+
+        <p style="color:#b5c9bf;font-size:19px;line-height:1.7;margin:0;max-width:690px;">
+          A clean starting point is running inside Docker and connected to the Alloy preview. The repository began empty; it now has a stable, reproducible development environment.
+        </p>
+
+        <div class="status-grid" style="display:grid;gap:16px;grid-template-columns:repeat(3,1fr);margin-top:48px;">
+          <article style="background:#11241b;border:1px solid #254638;border-radius:16px;padding:22px;">
+            <div style="color:#7f9c8e;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">Runtime</div>
+            <div style="font-size:18px;font-weight:650;margin-top:10px;">Docker</div>
+            <div style="color:#90ad9f;font-size:14px;margin-top:4px;">Isolated and repeatable</div>
+          </article>
+          <article style="background:#11241b;border:1px solid #254638;border-radius:16px;padding:22px;">
+            <div style="color:#7f9c8e;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">Frontend</div>
+            <div style="font-size:18px;font-weight:650;margin-top:10px;">Port 3000</div>
+            <div style="color:#90ad9f;font-size:14px;margin-top:4px;">Proxied through Alloy</div>
+          </article>
+          <article style="background:#11241b;border:1px solid #254638;border-radius:16px;padding:22px;">
+            <div style="color:#7f9c8e;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">Network</div>
+            <div style="font-size:18px;font-weight:650;margin-top:10px;">Host mode</div>
+            <div style="color:#90ad9f;font-size:14px;margin-top:4px;">Sandbox compatible</div>
+          </article>
+        </div>
+
+        <div style="align-items:center;border-top:1px solid #254638;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;margin-top:48px;padding-top:28px;">
+          <span style="color:#90ad9f;font-size:14px;">Next step: turn this foundation into your product.</span>
+          <a href="https://github.com/stackbuilds/operatoropen1234567890" style="background:#effbf5;border-radius:999px;color:#0a1812;font-size:14px;font-weight:750;padding:12px 18px;text-decoration:none;transition:background .15s ease;">View repository</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
